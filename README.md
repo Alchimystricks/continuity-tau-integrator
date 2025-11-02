@@ -101,4 +101,5 @@ Auxiliary rate functions:
 ---
 
 ## How to cite
-See `CITATION.cff`. A Zenodo DOI will be assigned after upload; update this README with the DOI.
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.17503835.svg)](https://doi.org/10.5281/zenodo.17503835)  
+Geisbauer, J. (2025). *Beyond Relativity V — Groundbreaking Relativistic Time Correction for GNSS, Space-Time Navigation and Autonomous Systems.* Zenodo. https://doi.org/10.5281/zenodo.17503835
